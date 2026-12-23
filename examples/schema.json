@@ -1,0 +1,42 @@
+{
+  "key": "external_id",
+  "fields": [
+    {
+      "name": "external_id",
+      "source": "ID",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "name",
+      "source": "Full Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "email",
+      "source": "Email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "name": "joined_on",
+      "source": "Joined",
+      "type": "date"
+    },
+    {
+      "name": "stage",
+      "source": "Stage",
+      "type": "enum",
+      "values": [
+        "new",
+        "active"
+      ]
+    },
+    {
+      "name": "notes",
+      "source": "Notes",
+      "type": "text"
+    }
+  ]
+}

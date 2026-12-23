@@ -1,0 +1,19 @@
+{
+  "name": "scopeworks-data-gate",
+  "version": "0.1.0",
+  "description": "Deterministic migration gate for CSV exports",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "scopeworks-data-gate": "./bin/gate.mjs"
+  },
+  "exports": "./src/gate.mjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/gate.mjs --input examples/contacts.csv --schema examples/schema.json --dry-run --allow-partial"
+  }
+}

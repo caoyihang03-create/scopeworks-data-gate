@@ -1,0 +1,7 @@
+ID,Full Name,Email,Joined,Stage,Notes
+C-001,Example Person,person@example.test,2026-12-01,new,"Two lines,
+with ""quoted"" content"
+C-002,Another Example,other@EXAMPLE.TEST,2026-12-02,active,=2+2
+C-003,Invalid Example,not-an-email,2026-02-30,new,synthetic
+C-004,Duplicate One,one@example.test,2026-12-01,new,
+C-004,Duplicate Two,two@example.test,2026-12-01,new,
